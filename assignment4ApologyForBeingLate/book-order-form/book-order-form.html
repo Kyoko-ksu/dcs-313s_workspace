@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Order Form</title>
+
+    <style>
+        .container{
+            display: flex;
+            margin-top: 10px;
+        }
+
+        .wrap{
+            flex: 1;
+            margin-top: 10px;
+        }
+
+        .wrap input{
+            margin-top: 10px;
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1><b>Book Order Form</b></h2>
+    
+    <!--Name-->
+    <div class="container">
+        <form action="" class="wrap">
+            <label for="">Full Name*</label><br>
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+        </form>
+    
+    <!--Address-->
+    </div>
+    
+    <div class="container">
+        <form action="" class="wrap">
+            <label for="">Address*</label><br>
+
+            <input type="text" placeholder="Village"><br>
+            <input type="text" placeholder="Commune"><br>
+            <input type="text" placeholder="District">
+            <input type="text" placeholder="Province">
+            <input type="number" placeholder="Zip Code">
+        </form>
+    </div>
+
+    <!--Email-->
+    <div>
+        <form action="" class="wrap">
+            <label for="">Email*</label><br>
+            <input type="text" placeholder="example@gmail.com"><br>
+
+            <label for="">How many do you want to buy? and Code of Product*</label><br>
+            <input type="text" id="slash" placeholder="Number/Product Name"><br>
+            <script> /* works when typing space after numbers, it will add a slash between */
+                document.getElementById("slash").addEventListener("input", function (e) {
+                    this.value = this.value.replace(/^(\d+)\s+([a-zA-Z])/, "$1 / $2");
+                });
+            </script>
+
+            <label for="">Credit Card*</label><br>
+            <input type="text" id="cardNumber" inputmode="numeric" placeholder="0000-0000-0000-0000" maxlength="19" autocomplete="cc-number" required>
+            <img src="../book-order-form/images/mastercard-svgrepo-com.svg" alt="Mastercard" height="20">
+            <img src="../book-order-form/images/visa-3-svgrepo-com.svg" alt="Visacard" height="20"><br>
+            <label for="">Exp. Date*</label><br>
+            <input type="date">
+            <input type="date"><br>
+
+
+
+            <script>
+                document.getElementById("cardNumber").addEventListener("input", function (e) {
+                    // just digits 0 to 9
+                    let digits = this.value.replace(/\D/g, "");
+
+                    // group digits into chunks of 4
+                    let formatted = digits.match(/.{1,4}/g);
+                    this.value = formatted ? formatted.join("-") : "";
+                });
+            </script>
+
+            <input type="submit" value="Pay Now">
+            <input type="reset" value="Resets">
+        </form>
+    </div>
+       
+</body>
+</html>

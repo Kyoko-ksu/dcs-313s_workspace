@@ -1,0 +1,63 @@
+
+.form-container {
+    width: 900px;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.form-row label {
+    font-size: 22px;
+    text-align: right;
+    line-height: 1.6;
+}
+
+.form-row label span {
+    color: red;
+}
+
+.form-row input {
+    height: 36px;
+    border: 2px solid #ccc;
+    font-size: 18px;
+    padding: 2px 8px;
+}
+
+.phone-heading {
+    margin-left: 190px;
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+.phone-inputs {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.phone-inputs input:nth-child(1) {
+    width: 160px;
+}
+
+.phone-inputs input:nth-child(2) {
+    width: 140px;
+}
+
+.phone-inputs input:nth-child(3) {
+    flex: 1;
+}
+
+.form-row textarea {
+    height: 140px;
+    border: 2px solid #ccc;
+    font-size: 18px;
+    padding: 8px;
+    resize: both;
+}

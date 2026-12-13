@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Creation</title>
+    <style>
+
+        .container{
+            max-width: 900px;
+        }
+
+        .required{
+            color: red;
+        }
+
+        .gap{
+            display: grid;
+            grid-template-columns: 120px 200px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .long-box{
+            width: 450px;
+        }
+
+        .short-box{
+            width: 290px;
+        }
+
+        /* Phone */
+        .phone{
+            display: flex;  /* extraaaaa for first div in Phone */
+            align-items: flex-end; /*to align your phone with the form */
+            gap: 10px;
+        }
+
+    
+        .phone2{
+            padding-bottom: 6px;
+            white-space: nowrap;
+        }
+
+
+        .phone-heading{
+            display: grid;
+            grid-template-columns: 110px 25px 110px 25px 200px;
+            row-gap: 8px;
+            column-gap: 8px;
+            align-items: center;
+        }
+
+        .sub-heading{
+            text-align: center;
+        }
+
+        .dash{
+            text-align: center;
+        }
+
+        .phone-heading input{
+            box-sizing: border-box;
+
+        }
+      
+    
+
+        
+    </style>
+</head>
+<body>
+    <h1>Register - Create Account</h1>
+    <form class="container">
+
+        <!--Part1-->
+        <div class="gap">
+            <label for=""><span class="required">*</span> Your Name:</label>
+            <input type="text" id="your-name" class="long-box"><br>
+        </div>
+        <div class="gap">
+            <label for=""><span class="required">*</span> Email:</label>
+            <input type="text" id="email" class="long-box"><br>
+        </div>
+        <div class="gap">
+            <label for=""><span class="required">*</span> Second Email:</label>
+            <input type="text" id="second-email" class="long-box"><br>
+        </div>
+        
+
+        <!--Phone-->
+
+        <div class="gap">
+            <label for="country-code" class="phone2">Your Phone</label>
+            
+            <div class="phone-heading">
+                <!--Top row-->
+                <label for="country-code" class="sub-heading">Country Code</label>
+                <span class="dash">-</span>
+                <label for="city-code" class="sub-heading">City Code</label>
+                <span class="dash">-</span>
+                <label for="phone-number" class="sub-heading">Phone Number</label>
+
+                <!--Bottom row-->
+                <input type="text" id="country-code">
+                <span class="dash">-</span>
+                <input type="text" id="city-code">
+                <span class="dash">-</span>
+                <input type="tel" id="phone-number">
+            </div>
+        </div>
+        
+
+        <!--Part2-->
+        <div class="gap" style="margin-top: 30px;">
+            <label for="">Mobile Phone</label>
+            <input type="tel" id="mobile-phone" class="long-box">
+        </div>
+        <div class="gap">
+            <label for=""><span class="required">*</span> Your Postal Address</label>
+            <textarea rows="4" cols="30"></textarea><br>
+
+        </div>
+        
+        <div class="gap">
+            <label for=""><span class="required">*</span> Country</label>
+            <select name="" id="">
+                <option value="">Canada</option>
+                <option value="">United States</option>
+                <option value="">Myanmar</option>
+                <option value="">Japan</option>
+            </select>
+        </div>
+
+        <div class="gap">
+            <label for=""><span class="required">*</span> Password</label>
+            <input type="text" class="short-box">
+
+            <label for=""><span class="required">*</span> Re-Enter Password</label>
+            <input type="text" class="short-box">
+        </div>s
+        
+        <div style="margin-left: 120px;">
+            <div style="margin-bottom: 10px;">
+                <input type="checkbox" required> I accept the <a href="../assignmentD3/term-of-use.html">term of use</a>
+            </div>
+            <div>
+                <input type="submit" value="Continue >>>">
+                <input type="reset" value="Reset">
+            </div>
+            
+        </div>
+    </form>
+</body>
+</html>
