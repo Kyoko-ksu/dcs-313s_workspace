@@ -1,0 +1,72 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-size: 30px
+}
+
+
+h2{
+    font-size: 25px
+}
+
+
+h1, h2{
+    color: red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 25px 0;
+}
+
+nav{
+    background-color: white;
+    border: 2px dotted red;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav ul{
+    list-style-type: none;
+}
+
+nav li{
+    display: inline;
+    margin: 0 5px;
+    font-size: 15px;
+}
+
+.sep{
+    color: red;
+    font-size: 10px;
+}
+
+nav a{
+    color: blue;
+    text-decoration: underline;
+}
+
+.visited{
+    color: purple;
+}
+
+.p{
+    font-style: italic;
+    font-size: 15px;
+    margin-top: 30px;
+}
+
+ol{
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 40px;
+}
+
+footer{
+    font-size: 15px;
+    margin-top: 30px;
+}
